@@ -17,15 +17,6 @@ const projects = [
       "Built as a scalable system to support continuous content expansion",
     ],
   },
-  {
-    title: "AI Resume Optimizer",
-    stack: "React • Python • FastAPI",
-    href: "#",
-    points: [
-      "Engineered an ATS-focused resume optimization tool using AI",
-      "Integrated FastAPI backend with React frontend for seamless interaction",
-    ],
-  },
 ];
 
 const socialLinks = [
