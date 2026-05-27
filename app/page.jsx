@@ -1,7 +1,7 @@
 const projects = [
   {
     title: "AgriAI — AI-Powered Agricultural Insights",
-    stack: "Next.js • Tailwind CSS • Vercel",
+    stack: "React.js • RAG  • Generative AI",
     href: "https://kris-hinova.vercel.app/",
     points: [
       "Built an AI-driven platform to deliver actionable insights for farmers",
